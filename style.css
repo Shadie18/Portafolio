@@ -35,6 +35,32 @@ h1 {
     margin-bottom: 20px;
 }
 
+.proyecto-img {
+    width: 100%;
+    height: 220px;             
+    object-fit: contain;       
+    background: #f5f7fa;     
+    border-radius: 12px;
+    margin-top: 15px;
+    padding: 10px;              
+    box-shadow: 0 8px 18px #0f2027;
+    transition: 0.3s ease;
+}
+
+.card:hover .proyecto-img {
+    transform: scale(1.03);
+}
+
+.card h3 {
+    margin-bottom: 8px;
+    color: #203a43;
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
 .nombre {
     font-size: 2.2rem;
     font-weight: bold;
